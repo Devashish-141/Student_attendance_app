@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\layout_item_student.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\layout\\item_student.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\layout_activity_id_card.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\layout\\activity_id_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\drawable_bg_roll_badge.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\drawable\\bg_roll_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\drawable_bg_avatar.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\drawable\\bg_avatar.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\layout_activity_add_student.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\layout\\activity_add_student.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\layout_fragment_settings.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\layout\\fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\drawable_search_bg.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\drawable\\search_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\layout_activity_student_profile.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\layout\\activity_student_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\drawable_avatar_bg.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\drawable\\avatar_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\layout_activity_student_detail.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\layout\\activity_student_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\drawable_spinner_bg.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\drawable\\spinner_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\drawable_bg_icon_btn.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\drawable\\bg_icon_btn.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\layout_fragment_dashboard.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\layout_activity_search.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\layout\\activity_search.xml"
+    },
+    {
+        "merged": "com.example.studentrecord.app-merged_res-34:/layout_activity_student_profile.xml.flat",
+        "source": "com.example.studentrecord.app-main-36:/layout/activity_student_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\drawable_circle_bg.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\drawable\\circle_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\menu_main_menu.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\menu\\main_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\drawable_bg_avatar_green.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\drawable\\bg_avatar_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\layout_activity_update_student.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\layout\\activity_update_student.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\drawable_roll_badge_bg.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\drawable\\roll_badge_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-merged_res-34:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\devas\\.gradle\\daemon\\8.2\\com.example.studentrecord.app-main-36:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    }
+]

@@ -1,0 +1,277 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.studentrecord"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="21"
+8-->INJECTED
+9        android:targetSdkVersion="34" />
+9-->INJECTED
+10
+11    <uses-permission android:name="android.permission.CAMERA" /> <!-- Don't require camera, as this requires a rear camera. This allows it to work on the Nexus 7 -->
+11-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:22:5-65
+11-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:22:22-62
+12    <uses-feature
+12-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:25:5-27:36
+13        android:name="android.hardware.camera"
+13-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:26:9-47
+14        android:required="false" />
+14-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:27:9-33
+15    <uses-feature
+15-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
+16        android:name="android.hardware.camera.front"
+16-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:29:9-53
+17        android:required="false" /> <!-- TODO replace above two with next line after Android 4.2 -->
+17-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:30:9-33
+18    <!-- <uses-feature android:name="android.hardware.camera.any"/> -->
+19    <uses-feature
+19-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:33:5-35:36
+20        android:name="android.hardware.camera.autofocus"
+20-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:34:9-57
+21        android:required="false" />
+21-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:35:9-33
+22    <uses-feature
+22-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:36:5-38:36
+23        android:name="android.hardware.camera.flash"
+23-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:37:9-53
+24        android:required="false" />
+24-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:38:9-33
+25    <uses-feature
+25-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:39:5-41:36
+26        android:name="android.hardware.screen.landscape"
+26-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:40:9-57
+27        android:required="false" />
+27-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:41:9-33
+28    <uses-feature
+28-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:42:5-44:36
+29        android:name="android.hardware.wifi"
+29-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:43:9-45
+30        android:required="false" />
+30-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:44:9-33
+31
+32    <permission
+32-->[androidx.core:core:1.9.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\ff7bde3b988d20ea059740f4bfcb411d\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+33        android:name="com.example.studentrecord.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+33-->[androidx.core:core:1.9.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\ff7bde3b988d20ea059740f4bfcb411d\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+34        android:protectionLevel="signature" />
+34-->[androidx.core:core:1.9.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\ff7bde3b988d20ea059740f4bfcb411d\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+35
+36    <uses-permission android:name="com.example.studentrecord.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+36-->[androidx.core:core:1.9.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\ff7bde3b988d20ea059740f4bfcb411d\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+36-->[androidx.core:core:1.9.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\ff7bde3b988d20ea059740f4bfcb411d\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+37
+38    <application
+38-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:3:5-50:19
+39        android:name="com.example.studentrecord.StudentRecordApp"
+39-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:4:9-41
+40        android:allowBackup="true"
+40-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:5:9-35
+41        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+41-->[androidx.core:core:1.9.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\ff7bde3b988d20ea059740f4bfcb411d\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+42        android:debuggable="true"
+43        android:extractNativeLibs="true"
+43-->INJECTED
+44        android:icon="@mipmap/ic_launcher"
+44-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:6:9-43
+45        android:label="@string/app_name"
+45-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:7:9-41
+46        android:roundIcon="@mipmap/ic_launcher_round"
+46-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:8:9-54
+47        android:supportsRtl="true"
+47-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:9:9-35
+48        android:theme="@style/Theme.StudentRecord" >
+48-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:10:9-51
+49        <activity
+49-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:11:9-19:20
+50            android:name="com.example.studentrecord.LoginActivity"
+50-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:12:13-42
+51            android:exported="true"
+51-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:13:13-36
+52            android:label="@string/app_name" >
+52-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:14:13-45
+53            <intent-filter>
+53-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:15:13-18:29
+54                <action android:name="android.intent.action.MAIN" />
+54-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:16:17-69
+54-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:16:25-66
+55
+56                <category android:name="android.intent.category.LAUNCHER" />
+56-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:17:17-77
+56-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:17:27-74
+57            </intent-filter>
+58        </activity>
+59        <activity
+59-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:20:9-24:48
+60            android:name="com.example.studentrecord.MainActivity"
+60-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:21:13-41
+61            android:exported="true"
+61-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:22:13-36
+62            android:label="@string/app_name"
+62-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:24:13-45
+63            android:theme="@style/Theme.StudentRecord" />
+63-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:23:13-55
+64        <activity
+64-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:25:9-29:49
+65            android:name="com.example.studentrecord.ui.shared.StudentProfileActivity"
+65-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:26:13-61
+66            android:exported="false"
+66-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:27:13-37
+67            android:label="My Profile"
+67-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:28:13-39
+68            android:theme="@style/AdminTheme" />
+68-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:29:13-46
+69        <activity
+69-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:30:9-34:49
+70            android:name="com.example.studentrecord.ui.shared.IdCardActivity"
+70-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:31:13-53
+71            android:exported="false"
+71-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:32:13-37
+72            android:label="Digital ID Card"
+72-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:33:13-44
+73            android:theme="@style/AdminTheme" />
+73-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:34:13-46
+74        <activity
+74-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:35:9-161
+75            android:name="com.example.studentrecord.ui.admin.AddStudentActivity"
+75-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:35:19-62
+76            android:exported="false"
+76-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:35:63-87
+77            android:label="Add Student"
+77-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:35:88-115
+78            android:parentActivityName="com.example.studentrecord.MainActivity" />
+78-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:35:116-158
+79        <activity
+79-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:36:9-167
+80            android:name="com.example.studentrecord.ui.admin.UpdateStudentActivity"
+80-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:36:19-65
+81            android:exported="false"
+81-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:36:66-90
+82            android:label="Update Student"
+82-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:36:91-121
+83            android:parentActivityName="com.example.studentrecord.MainActivity" />
+83-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:36:122-164
+84        <activity
+84-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:37:9-151
+85            android:name="com.example.studentrecord.SearchActivity"
+85-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:37:19-49
+86            android:exported="false"
+86-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:37:50-74
+87            android:label="Search Student"
+87-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:37:75-105
+88            android:parentActivityName="com.example.studentrecord.MainActivity" />
+88-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:37:106-148
+89        <activity
+89-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:38:9-167
+90            android:name="com.example.studentrecord.ui.admin.StudentDetailActivity"
+90-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:38:19-65
+91            android:exported="false"
+91-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:38:66-90
+92            android:label="Student Detail"
+92-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:38:91-121
+93            android:parentActivityName="com.example.studentrecord.MainActivity" />
+93-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:38:122-164
+94
+95        <provider
+95-->INJECTED
+96            android:name="androidx.core.content.FileProvider"
+96-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:41:13-62
+97            android:authorities="com.example.studentrecord.fileprovider"
+97-->INJECTED
+98            android:exported="false"
+98-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:43:13-37
+99            android:grantUriPermissions="true" >
+99-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:44:13-47
+100            <meta-data
+100-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:45:13-47:54
+101                android:name="android.support.FILE_PROVIDER_PATHS"
+101-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:46:17-67
+102                android:resource="@xml/file_paths" />
+102-->D:\sis folder\student-record-app-main\student-record-app-main\StudentRecordApp\app\src\main\AndroidManifest.xml:47:17-51
+103        </provider>
+104
+105        <activity
+105-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
+106            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+106-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:48:13-74
+107            android:clearTaskOnLaunch="true"
+107-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
+108            android:screenOrientation="sensorLandscape"
+108-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:50:13-56
+109            android:stateNotNeeded="true"
+109-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
+110            android:theme="@style/zxing_CaptureTheme"
+110-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
+111            android:windowSoftInputMode="stateAlwaysHidden" />
+111-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\c1adecc0b7d7f5b0eedeb7f8d2ac01e8\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
+112
+113        <provider
+113-->[androidx.emoji2:emoji2:1.2.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\57565bbb3ec9a6d1f7c09582b83cc0f4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+114            android:name="androidx.startup.InitializationProvider"
+114-->[androidx.emoji2:emoji2:1.2.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\57565bbb3ec9a6d1f7c09582b83cc0f4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+115            android:authorities="com.example.studentrecord.androidx-startup"
+115-->[androidx.emoji2:emoji2:1.2.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\57565bbb3ec9a6d1f7c09582b83cc0f4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+116            android:exported="false" >
+116-->[androidx.emoji2:emoji2:1.2.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\57565bbb3ec9a6d1f7c09582b83cc0f4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+117            <meta-data
+117-->[androidx.emoji2:emoji2:1.2.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\57565bbb3ec9a6d1f7c09582b83cc0f4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+118                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+118-->[androidx.emoji2:emoji2:1.2.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\57565bbb3ec9a6d1f7c09582b83cc0f4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+119                android:value="androidx.startup" />
+119-->[androidx.emoji2:emoji2:1.2.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\57565bbb3ec9a6d1f7c09582b83cc0f4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+120            <meta-data
+120-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\devas\.gradle\caches\9.4.1\transforms\ca1a500a775dd35e597a8a083700dde0\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+121                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+121-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\devas\.gradle\caches\9.4.1\transforms\ca1a500a775dd35e597a8a083700dde0\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+122                android:value="androidx.startup" />
+122-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\devas\.gradle\caches\9.4.1\transforms\ca1a500a775dd35e597a8a083700dde0\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+123            <meta-data
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+124                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+124-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+125                android:value="androidx.startup" />
+125-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+126        </provider>
+127
+128        <receiver
+128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+129            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+129-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+130            android:directBootAware="false"
+130-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+131            android:enabled="true"
+131-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+132            android:exported="true"
+132-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+133            android:permission="android.permission.DUMP" >
+133-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+134            <intent-filter>
+134-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+135                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+135-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+135-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+136            </intent-filter>
+137            <intent-filter>
+137-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+138                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+138-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+138-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+139            </intent-filter>
+140            <intent-filter>
+140-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+141                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+141-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+141-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+142            </intent-filter>
+143            <intent-filter>
+143-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+144                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+144-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+144-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\devas\.gradle\caches\9.4.1\transforms\34a3f49ff564fcdfd9cdda5d13c265f8\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+145            </intent-filter>
+146        </receiver>
+147    </application>
+148
+149</manifest>

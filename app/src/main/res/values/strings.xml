@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Student Record App</string>
+    <string name="roll_no_format">Roll Number: %1$s</string>
+    <string name="course_format">Course: %1$s</string>
+    <string name="dept_format">Department: %1$s</string>
+    <string name="contact_format">Contact: %1$s</string>
+    <string name="email_format">Email: %1$s</string>
+    <string name="student_id_format">Student ID: #%1$d</string>
+
+    <string name="export_pdf">PDF</string>
+    <string name="export_csv">CSV</string>
+    <string name="total_label">Total</string>
+    <string name="active_label">Active</string>
+    <string name="inactive_label">Inactive</string>
+    <string name="depts_label">Depts</string>
+    <string name="search_hint">Search students...</string>
+    <string name="upload_click_hint">Click to upload files</string>
+    <string name="profile_course_dept_format">%1$s | %2$s</string>
+    <string name="attendance_format">%1$d%%</string>
+
+    <string name="sign_in">Sign In</string>
+    <string name="attendance_label_format">%1$d%% Attendance</string>
+    <string name="digital_id_title">Digital ID Card</string>
+    <string name="view_details">View Details</string>
+    <string name="notice_board_title">Notice Board</string>
+    <string name="academic_overview_title">Academic Overview</string>
+    <string name="quick_actions_title">Quick Actions</string>
+    <string name="view_syllabus">View Syllabus</string>
+    <string name="update_syllabus">Update Syllabus</string>
+    <string name="sign_out">Sign Out</string>
+</resources>

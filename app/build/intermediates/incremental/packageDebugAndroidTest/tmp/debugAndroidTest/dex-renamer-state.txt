@@ -1,0 +1,7 @@
+#Thu May 07 03:25:08 IST 2026
+base.0=D\:\\sis folder\\student-record-app-main\\student-record-app-main\\StudentRecordApp\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+base.1=D\:\\sis folder\\student-record-app-main\\student-record-app-main\\StudentRecordApp\\app\\build\\intermediates\\global_synthetics_dex\\debugAndroidTest\\generateDebugAndroidTestGlobalSynthetics\\classes.dex
+path.0=0/classes.dex
+path.1=classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex

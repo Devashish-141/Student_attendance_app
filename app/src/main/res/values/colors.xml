@@ -1,0 +1,26 @@
+<resources>
+    <color name="primary">#4A47E0</color>
+    <color name="primary_dark">#3532B3</color>
+    <color name="primary_light">#E0DFFF</color>
+    <color name="accent">#4A47E0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#6E6E6E</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="background">#F8F9FD</color>
+    <color name="error">#D32F2F</color>
+    <color name="success">#388E3C</color>
+    <color name="delete_color">#F44336</color>
+    <color name="delete_bg">#FFE5E5</color>
+    <color name="edit_color">#4A47E0</color>
+    <color name="status_active">#2ECC71</color>
+    <color name="status_active_bg">#E8F8F0</color>
+
+    <color name="notice_exam_bg">#FFF4E5</color>
+    <color name="notice_exam_text">#B26B00</color>
+    <color name="notice_holiday_bg">#E5F3FF</color>
+    <color name="notice_holiday_text">#0056B3</color>
+    <color name="notice_event_bg">#E5F9E5</color>
+    <color name="notice_event_text">#2D6A4F</color>
+</resources>

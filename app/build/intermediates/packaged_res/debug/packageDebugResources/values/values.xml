@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#4A47E0</color>
+    <color name="background">#F8F9FD</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="delete_bg">#FFE5E5</color>
+    <color name="delete_color">#F44336</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="edit_color">#4A47E0</color>
+    <color name="error">#D32F2F</color>
+    <color name="notice_event_bg">#E5F9E5</color>
+    <color name="notice_event_text">#2D6A4F</color>
+    <color name="notice_exam_bg">#FFF4E5</color>
+    <color name="notice_exam_text">#B26B00</color>
+    <color name="notice_holiday_bg">#E5F3FF</color>
+    <color name="notice_holiday_text">#0056B3</color>
+    <color name="primary">#4A47E0</color>
+    <color name="primary_dark">#3532B3</color>
+    <color name="primary_light">#E0DFFF</color>
+    <color name="status_active">#2ECC71</color>
+    <color name="status_active_bg">#E8F8F0</color>
+    <color name="success">#388E3C</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#6E6E6E</color>
+    <color name="white">#FFFFFF</color>
+    <integer name="dashboard_flow_max_elements">2</integer>
+    <string name="academic_overview_title">Academic Overview</string>
+    <string name="active_label">Active</string>
+    <string name="app_name">Student Record App</string>
+    <string name="attendance_format">%1$d%%</string>
+    <string name="attendance_label_format">%1$d%% Attendance</string>
+    <string name="contact_format">Contact: %1$s</string>
+    <string name="course_format">Course: %1$s</string>
+    <string name="dept_format">Department: %1$s</string>
+    <string name="depts_label">Depts</string>
+    <string name="digital_id_title">Digital ID Card</string>
+    <string name="email_format">Email: %1$s</string>
+    <string name="export_csv">CSV</string>
+    <string name="export_pdf">PDF</string>
+    <string name="inactive_label">Inactive</string>
+    <string name="notice_board_title">Notice Board</string>
+    <string name="profile_course_dept_format">%1$s | %2$s</string>
+    <string name="quick_actions_title">Quick Actions</string>
+    <string name="roll_no_format">Roll Number: %1$s</string>
+    <string name="search_hint">Search students...</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="student_id_format">Student ID: #%1$d</string>
+    <string name="total_label">Total</string>
+    <string name="update_syllabus">Update Syllabus</string>
+    <string name="upload_click_hint">Click to upload files</string>
+    <string name="view_details">View Details</string>
+    <string name="view_syllabus">View Syllabus</string>
+    <style name="AdminCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">2dp</item>
+    </style>
+    <style name="AdminTheme" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSurface">@color/white</item>
+    </style>
+    <style name="AppToolbar" parent="Widget.AppCompat.Toolbar">
+        <item name="android:background">@color/primary</item>
+        <item name="titleTextColor">@color/white</item>
+    </style>
+    <style name="CardStyle" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardElevation">4dp</item>
+        <item name="cardCornerRadius">8dp</item>
+    </style>
+    <style name="CustomDialogTheme" parent="Theme.Material3.Light.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+    <style name="Theme.StudentRecord" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="colorSurface">@color/white</item>
+    </style>
+</resources>

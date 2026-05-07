@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Anushka Sharma",
+        "rollNo": "MCA001",
+        "course": "MCA",
+        "department": "Computer Science",
+        "contact": "9876543210",
+        "email": "anushka@example.com",
+        "status": "Active",
+        "imageUri": null,
+        "updated_at": "2026-05-06T21:25:00"
+    },
+    {
+        "id": 2,
+        "name": "Rahul Kumar",
+        "rollNo": "MCA002",
+        "course": "MCA",
+        "department": "Information Technology",
+        "contact": "9123456789",
+        "email": "rahul@example.com",
+        "status": "Active",
+        "imageUri": null,
+        "updated_at": "2026-05-06T21:26:00"
+    }
+]
